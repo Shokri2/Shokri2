@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Shokri Samara 👋</h1>
+<h1 align="center">Hi, I'm Shokri Samara</h1>
 <h3 align="center">Full Stack Developer · Co-Founder of The Four Coders · Amman, Jordan</h3>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 ---
 
-## 🧑‍💻 About me
+## About me
 
 - I build full-stack web apps with **React** and **Node.js**, from the database and a secure API to a clean, responsive UI.
 - I'm a **Co-Founder & Full Stack Developer at [The Four Coders](https://store.tfs.ink)**, a four-person team working in web, AI and IoT. We run two live platforms:
@@ -18,7 +18,7 @@
 - I'm a university student studying **IoT and sensors**.
 - I care about clean code, role-based security and good UI/UX.
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Frontend**
 ![React](https://img.shields.io/badge/React.js-20232A?logo=react&logoColor=61DAFB)
@@ -50,17 +50,17 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🌱 **[AL-HASAD GATE](https://github.com/Shokri2/final-project-full-stack)** | Smart-agriculture platform connecting farmers with specialist agronomists. 3 roles, consultation workflow, dashboards | React, Express, PostgreSQL, JWT |
-| 🏥 **[Clinic Management System](https://github.com/Shokri2/Backend2026-Clinic)** | Appointment booking with admin, doctor and patient roles. Backend deployed on Render | React, Express, MongoDB, JWT |
-| 🍽️ **[Restaurant Website](https://github.com/Shokri2/React26-resturant-project)** | Menu, cart, table reservations and admin menu management | React, MUI, Context API |
-| 💪 **[Flex Gem](https://github.com/Shokri2/Flex-Gem-Sdk)** · [Live](https://shokri2.github.io/Flex-Gem-Sdk/) | Gym website with a training library, workout videos and membership sign-up | HTML, CSS, JavaScript |
-| 🌸 **[Aurra Perfume](https://github.com/Shokri2/AURRA-PERFUME-SDK)** · [Live](https://shokri2.github.io/AURRA-PERFUME-SDK/) | Multi-page perfume brand website | HTML, CSS |
+| **[AL-HASAD GATE](https://github.com/Shokri2/final-project-full-stack)** | Smart-agriculture platform connecting farmers with specialist agronomists. 3 roles, consultation workflow, dashboards | React, Express, PostgreSQL, JWT |
+| **[Clinic Management System](https://github.com/Shokri2/Backend2026-Clinic)** | Appointment booking with admin, doctor and patient roles. Backend deployed on Render | React, Express, MongoDB, JWT |
+| **[Restaurant Website](https://github.com/Shokri2/React26-resturant-project)** | Menu, cart, table reservations and admin menu management | React, MUI, Context API |
+| **[Flex Gem](https://github.com/Shokri2/Flex-Gem-Sdk)** · [Live](https://shokri2.github.io/Flex-Gem-Sdk/) | Gym website with a training library, workout videos and membership sign-up | HTML, CSS, JavaScript |
+| **[Aurra Perfume](https://github.com/Shokri2/AURRA-PERFUME-SDK)** · [Live](https://shokri2.github.io/AURRA-PERFUME-SDK/) | Multi-page perfume brand website | HTML, CSS |
 
-## 📫 Let's connect
+## Let's connect
 
 I'm open to **full stack / frontend developer** roles and freelance projects.
 Reach me on [LinkedIn](https://www.linkedin.com/in/shokri-samara) or by [email](mailto:shokriadnan2005@gmail.com).
