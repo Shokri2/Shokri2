@@ -54,9 +54,9 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[AL-HASAD GATE](https://github.com/Shokri2/final-project-full-stack)** | Smart-agriculture platform connecting farmers with specialist agronomists. 3 roles, consultation workflow, dashboards | React, Express, PostgreSQL, JWT |
-| **[Clinic Management System](https://github.com/Shokri2/Backend2026-Clinic)** | Appointment booking with admin, doctor and patient roles. Backend deployed on Render | React, Express, MongoDB, JWT |
-| **[Restaurant Website](https://github.com/Shokri2/React26-resturant-project)** | Menu, cart, table reservations and admin menu management | React, MUI, Context API |
+| **[AL-HASAD GATE](https://github.com/Shokri2/final-project-full-stack)** · [Live](https://al-hasad-gate.onrender.com) | Smart-agriculture platform connecting farmers with specialist agronomists. 3 roles, consultation workflow, dashboards | React, Express, PostgreSQL, JWT |
+| **[Clinic Management System](https://github.com/Shokri2/Backend2026-Clinic)** · [Live](https://shokri-clinic.onrender.com) | Appointment booking with admin, doctor and patient roles | React, Express, MongoDB, JWT |
+| **[Restaurant Website](https://github.com/Shokri2/React26-resturant-project)** · [Live](https://shokri-restaurant.onrender.com) | Menu, cart, table reservations and admin menu management | React, MUI, Context API |
 | **[Flex Gem](https://github.com/Shokri2/Flex-Gem-Sdk)** · [Live](https://shokri2.github.io/Flex-Gem-Sdk/) | Gym website with a training library, workout videos and membership sign-up | HTML, CSS, JavaScript |
 | **[Aurra Perfume](https://github.com/Shokri2/AURRA-PERFUME-SDK)** · [Live](https://shokri2.github.io/AURRA-PERFUME-SDK/) | Multi-page perfume brand website | HTML, CSS |
 
