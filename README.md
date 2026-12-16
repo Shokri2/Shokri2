@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://shokri-samara.onrender.com"><img src="https://img.shields.io/badge/Portfolio-shokri--samara.onrender.com-111827?logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/shokri-samara"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:shokriadnan2005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:shokrisamara@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://store.tfs.ink"><img src="https://img.shields.io/badge/TFC_Stores-store.tfs.ink-2EA44F" alt="TFC Stores"></a>
 </p>
 
@@ -64,4 +64,4 @@
 ## Let's connect
 
 I'm open to **full stack / frontend developer** roles and freelance projects.
-See more of my work on my [portfolio](https://shokri-samara.onrender.com), or reach me on [LinkedIn](https://www.linkedin.com/in/shokri-samara) or by [email](mailto:shokriadnan2005@gmail.com).
+See more of my work on my [portfolio](https://shokri-samara.onrender.com), or reach me on [LinkedIn](https://www.linkedin.com/in/shokri-samara) or by [email](mailto:shokrisamara@gmail.com).
