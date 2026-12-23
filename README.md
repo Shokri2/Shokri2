@@ -33,7 +33,6 @@
 **Backend**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/RESTful_APIs-0096D6)
 ![JWT](https://img.shields.io/badge/JWT_Auth-000000?logo=jsonwebtokens&logoColor=white)
 ![API Integration](https://img.shields.io/badge/API_Integration-5A29E4)
@@ -46,7 +45,6 @@
 **AI & Tools**
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
