@@ -16,7 +16,7 @@
 - I'm a **Co-Founder & Full Stack Developer at [The Four Coders](https://store.tfs.ink)**, a four-person team working in web, AI and IoT. We run two live platforms:
   - **[TFC Stores](https://store.tfs.ink)**: a subscription e-commerce platform where businesses launch their own branded online store
   - **[Tashabok (تشابك)](https://projects.tfs.ink)**: a platform that helps computer science and IoT students complete their graduation projects
-- I'm a university student studying **IoT and sensors**.
+- I'm a final-year **B.Sc. Computer Science & IoT** student at Al-Balqa Applied University (Al-Huson University College), graduating in **2027**.
 - I care about clean code, role-based security and good UI/UX.
 
 ## Tech stack
