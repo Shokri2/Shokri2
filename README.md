@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Shokri Samara</h1>
-<h3 align="center">Full Stack Developer · Co-Founder of The Four Coders · Amman, Jordan</h3>
+<h3 align="center">Full Stack Web Developer · React & Node.js · Amman, Jordan</h3>
 
 <p align="center">
   <a href="https://shokri-samara.onrender.com"><img src="https://img.shields.io/badge/Portfolio-shokri--samara.onrender.com-111827?logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -13,9 +13,7 @@
 ## About me
 
 - I build full-stack web apps with **React** and **Node.js**, from the database and a secure API to a clean, responsive UI.
-- I'm a **Co-Founder & Full Stack Developer at [The Four Coders](https://store.tfs.ink)**, a four-person team working in web, AI and IoT. We run two live platforms:
-  - **[TFC Stores](https://store.tfs.ink)**: a subscription e-commerce platform where businesses launch their own branded online store
-  - **[Tashabok (تشابك)](https://projects.tfs.ink)**: a platform that helps computer science and IoT students complete their graduation projects
+- I work as a **freelance full stack web developer** with [The Four Coders](https://tfs.ink), a web, AI and IoT company. I built the [company website](https://tfs.ink).
 - I'm a final-year **B.Sc. Computer Science & IoT** student at Al-Balqa Applied University (Al-Huson University College), graduating in **2027**.
 - I care about clean code, role-based security and good UI/UX.
 
@@ -47,6 +45,9 @@
 ![AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![Pull Requests](https://img.shields.io/badge/Pull_Requests-8250DF?logo=github&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 
 ## Featured projects
@@ -56,8 +57,8 @@
 | **[AL-HASAD GATE](https://github.com/Shokri2/final-project-full-stack)** · [Live](https://al-hasad-gate.onrender.com) | Smart-agriculture platform connecting farmers with specialist agronomists. 3 roles, consultation workflow, dashboards | React, Express, PostgreSQL, JWT |
 | **[Clinic Management System](https://github.com/Shokri2/Backend2026-Clinic)** · [Live](https://shokri-clinic.onrender.com) | Appointment booking with admin, doctor and patient roles | React, Express, MongoDB, JWT |
 | **[Restaurant Website](https://github.com/Shokri2/React26-resturant-project)** · [Live](https://shokri-restaurant.onrender.com) | Menu, cart, table reservations and admin menu management | React, MUI, Context API |
-| **[Flex Gem](https://github.com/Shokri2/Flex-Gem-Sdk)** · [Live](https://shokri2.github.io/Flex-Gem-Sdk/) | Gym website with a training library, workout videos and membership sign-up | HTML, CSS, JavaScript |
-| **[Aurra Perfume](https://github.com/Shokri2/AURRA-PERFUME-SDK)** · [Live](https://shokri2.github.io/AURRA-PERFUME-SDK/) | Multi-page perfume brand website | HTML, CSS |
+| **Sawtak Trip** · [Results](https://shokri-samara.onrender.com) | Say where you want to go in Arabic or English and see it on the map. Team project, 1st place at Hackathon Aqaba 2026 | Speech recognition, OpenStreetMap |
+| **SADA** · [Results](https://shokri-samara.onrender.com) | Fine-tuning a voice model on Saudi Arabic speech, with a tool that compares it to the original. Team of two | Python, PyTorch, FastAPI, React |
 
 ## Let's connect
 
